@@ -1,0 +1,103 @@
+/* PomodoroTimer Component Styles */
+
+/* Timer display — large centered countdown */
+.timer-display {
+  text-align: center;
+  padding: 20px 0 15px 0;
+}
+
+/* Large countdown numbers */
+.timer-text {
+  font-size: 64px;
+  font-weight: 700;
+  color: #e4e6eb;
+  letter-spacing: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Progress bar container */
+.timer-progress-container {
+  width: 100%;
+  height: 6px;
+  background: #1a1d29;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+/* Progress bar fill — shrinks as time passes */
+.timer-progress-fill {
+  height: 100%;
+  background: #5b8def;
+  border-radius: 10px;
+  transition: width 1s linear;
+}
+
+/* Buttons row */
+.timer-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Base timer button style */
+.timer-btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+/* Start button — blue */
+.timer-btn.start {
+  background: #5b8def;
+  color: white;
+}
+
+.timer-btn.start:hover {
+  background: #4a7dd9;
+}
+
+/* Pause button — yellow */
+.timer-btn.pause {
+  background: #f59e0b;
+  color: white;
+}
+
+.timer-btn.pause:hover {
+  background: #d97706;
+}
+
+/* Reset button — subtle */
+.timer-btn.reset {
+  background: #2d3142;
+  color: #9ca3af;
+}
+
+.timer-btn.reset:hover {
+  background: #3d4263;
+  color: #e4e6eb;
+}
+
+/* Session badge — work or break indicator */
+.session-badge {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Work session — blue */
+.session-badge.work {
+  background: #1e3a5f;
+  color: #5b8def;
+}
+
+/* Break session — green */
+.session-badge.break {
+  background: #14532d;
+  color: #22c55e;
+}

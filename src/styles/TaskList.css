@@ -1,0 +1,101 @@
+/* TaskList Component Styles */
+
+/* Input area container — holds text input and Add button side by side */
+.task-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Text input field for typing new tasks */
+.task-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #3d4263;
+  background: #1a1d29;
+  color: #e4e6eb;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Highlight input border when user clicks into it */
+.task-input:focus {
+  border-color: #5b8def;
+}
+
+/* Task list — removes default ul styling */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Individual task row */
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: #1a1d29;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+
+/* Completed task row fades out slightly */
+.task-item.completed {
+  opacity: 0.5;
+}
+
+/* Checkbox styling */
+.task-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #5b8def;
+}
+
+/* Task text — takes up remaining space in the row */
+.task-text {
+  flex: 1;
+  font-size: 14px;
+  color: #e4e6eb;
+}
+
+/* Strikethrough applied when parent li has completed class */
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Delete button — transparent by default */
+.delete-btn {
+  background: transparent;
+  color: #9ca3af;
+  border: none;
+  padding: 2px 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+/* Delete button turns red on hover */
+.delete-btn:hover {
+  color: #ef4444;
+  background: transparent;
+}
+
+/* Remaining task count in header */
+.task-count {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* Message shown when task list is empty */
+.no-tasks {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+  padding: 20px 0;
+}

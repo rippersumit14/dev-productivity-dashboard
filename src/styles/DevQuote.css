@@ -1,0 +1,62 @@
+/* DevQuote Component Styles */
+
+/* Quote content area */
+.quote-content {
+  padding: 10px 0;
+}
+
+/* The quote text itself */
+.quote-text {
+  font-size: 16px;
+  color: #e4e6eb;
+  line-height: 1.7;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+/* Author name */
+.quote-author {
+  font-size: 14px;
+  color: #5b8def;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Loading message */
+.quote-loading {
+  font-size: 14px;
+  color: #9ca3af;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Error message */
+.quote-error {
+  font-size: 14px;
+  color: #ef4444;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Refresh button — outlined style */
+.refresh-btn {
+  background: transparent;
+  color: #5b8def;
+  border: 1px solid #5b8def;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.refresh-btn:hover {
+  background: #5b8def;
+  color: white;
+}
+
+/* Disabled state while loading */
+.refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,109 @@
+/* QuickNotes Component Styles */
+
+/* Textarea — styled to match task input area */
+.notes-textarea {
+  width: 100%;
+  height: 120px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #3d4263;
+  background: #1a1d29;
+  color: #e4e6eb;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  resize: vertical;
+  outline: none;
+  line-height: 1.5;
+}
+
+/* Highlight border when user clicks into textarea */
+.notes-textarea:focus {
+  border-color: #5b8def;
+}
+
+/* Character count shown below textarea */
+.char-count {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: right;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+/* Add note button — full width */
+.add-note-btn {
+  width: 100%;
+  padding: 8px;
+  background: #5b8def;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 15px;
+}
+
+.add-note-btn:hover {
+  background: #4a7dd9;
+}
+
+/* Notes list — removes default ul styling */
+.notes-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Individual note row */
+.note-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background: #1a1d29;
+  border-radius: 8px;
+  border-left: 3px solid #5b8def;
+}
+
+/* Note text — takes up remaining space */
+.note-text {
+  flex: 1;
+  font-size: 14px;
+  color: #e4e6eb;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* Delete button — transparent by default */
+.delete-note-btn {
+  background: transparent;
+  color: #9ca3af;
+  border: none;
+  padding: 2px 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.2s;
+  flex-shrink: 0;
+}
+
+/* Delete button turns red on hover */
+.delete-note-btn:hover {
+  color: #ef4444;
+  background: transparent;
+}
+
+/* Notes count in header */
+.notes-count {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* Message shown when no notes exist */
+.no-notes {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+  padding: 20px 0;
+}
